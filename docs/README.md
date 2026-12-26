@@ -9,11 +9,14 @@ FreeMentors is at the foundation stage. The documents here are meant to help peo
 | Document | Purpose |
 | --- | --- |
 | [Project foundation](foundation.md) | Working purpose, proposed pillars, people, and possible service areas |
+| [Broader network concept](opportunity-network-concept.md) | Exploratory proposal for a people-and-business opportunity network and pre-launch announcement |
 | [Open questions](questions.md) | Questions to answer with prospective learners, mentors, and contributors |
 | [Build readiness](build-readiness.md) | A non-prescriptive path from discovery and a manual pilot toward implementation |
 | [Decision records](decisions/README.md) | How important choices are captured and revisited |
 | [Decision template](decisions/000-template.md) | Copy this when documenting a significant decision |
 | [Contributing](../CONTRIBUTING.md) | How to join the project and propose changes |
+
+The broader network concept is an exploratory pivot proposal. It does not supersede the current foundation or represent an accepted change in project direction.
 
 ## How to use these documents
 
