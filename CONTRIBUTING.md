@@ -6,7 +6,8 @@ Thanks for helping shape FreeMentors. The repository is at an early foundation s
 
 1. Read the [documentation index](docs/README.md).
 2. Review the [project foundation](docs/foundation.md) and [open questions](docs/questions.md).
-3. Check existing [decision records](docs/decisions/README.md) before proposing a change that may conflict with an agreed direction.
+3. Read the [build-readiness guide](docs/build-readiness.md) before proposing application code.
+4. Check existing [decision records](docs/decisions/README.md) before proposing a change that may conflict with an agreed direction.
 
 ## Ways to contribute
 

@@ -6,6 +6,7 @@ FreeMentors is a project for connecting people who want to learn with mentors wh
 
 - [Project foundation and proposed pillars](docs/foundation.md)
 - [Open questions](docs/questions.md)
+- [Build readiness](docs/build-readiness.md)
 - [Documentation map and decision records](docs/README.md)
 - [Contributing guide](CONTRIBUTING.md)
 
