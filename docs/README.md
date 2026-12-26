@@ -10,6 +10,7 @@ FreeMentors is at the foundation stage. The documents here are meant to help peo
 | --- | --- |
 | [Project foundation](foundation.md) | Working purpose, proposed pillars, people, and possible service areas |
 | [Open questions](questions.md) | Questions to answer with prospective learners, mentors, and contributors |
+| [Build readiness](build-readiness.md) | A non-prescriptive path from discovery and a manual pilot toward implementation |
 | [Decision records](decisions/README.md) | How important choices are captured and revisited |
 | [Decision template](decisions/000-template.md) | Copy this when documenting a significant decision |
 | [Contributing](../CONTRIBUTING.md) | How to join the project and propose changes |
