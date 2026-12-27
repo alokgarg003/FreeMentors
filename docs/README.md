@@ -1,27 +1,56 @@
-# FreeMentors documentation
+# Documentation index
 
-FreeMentors is at the foundation stage. The documents here are meant to help people learn the project, surface unanswered questions, and record decisions as the community makes them.
+This index separates the project's direction, research, reviewed knowledge, operations, and historical drafts. FreeMentors is in **Phase 01: discovery and public explanation**; these documents do not claim that a service or listing platform is live.
 
-**The product pillars and options in these documents are drafts. They are not approved policy or a settled technical design.** Please add evidence, corrections, and alternatives through a discussion or pull request.
-
-## Start here
+## Project direction
 
 | Document | Purpose |
 | --- | --- |
-| [Project foundation](foundation.md) | Working purpose, proposed pillars, people, and possible service areas |
-| [Broader network concept](opportunity-network-concept.md) | Exploratory proposal for a people-and-business opportunity network and pre-launch announcement |
-| [Open questions](questions.md) | Questions to answer with prospective learners, mentors, and contributors |
-| [Build readiness](build-readiness.md) | A non-prescriptive path from discovery and a manual pilot toward implementation |
-| [Decision records](decisions/README.md) | How important choices are captured and revisited |
-| [Decision template](decisions/000-template.md) | Copy this when documenting a significant decision |
-| [Contributing](../CONTRIBUTING.md) | How to join the project and propose changes |
+| [Vision](vision.md) | Current broad purpose and boundaries |
+| [Strategy](strategy.md) | Discovery approach, with an initial business-first research lens |
+| [Project status](project-status.md) | Current phase, what exists, and what remains undecided |
+| [Participation](participation.md) | Ways people and organizations can contribute |
+| [Discovery roadmap](discovery-roadmap.md) | Conditional steps from learning to a possible pilot |
+| [Business model exploration](business-model-exploration.md) | Sustainability questions; no model is selected |
+| [Website brief](website-brief.md) | The announcement page and future website requirements |
 
-The broader network concept is an exploratory pivot proposal. It does not supersede the current foundation or represent an accepted change in project direction.
+## Research and evidence
 
-## How to use these documents
+| Document or folder | Purpose |
+| --- | --- |
+| [Research method](research-method.md) | Traceable path from a question to a conclusion |
+| [Research workspace](../research/README.md) | Questions, sources, observations, maps, and synthesis |
+| [Research questions](../research/questions/README.md) | Initial business-first discovery questions |
+| [Source records](../research/sources/README.md) | Source attribution and review dates |
+| [Existing source URL collection](../source%20directory%20urls/Source_Urls_1.md) | Preserved source material; entries are not individually verified by being present here |
 
-- Treat a statement marked **proposed** as a prompt for discussion, not a commitment.
-- Prefer recording the problem, evidence, options, and trade-offs before selecting a solution.
-- Use a decision record for choices that affect product direction, trust, privacy, governance, or architecture.
-- Keep questions open until there is enough input to make a clear decision. Name an owner and next step when possible.
-- Update this index when adding a lasting project document.
+## Reviewed knowledge
+
+| Document or folder | Purpose |
+| --- | --- |
+| [Knowledge collection](../knowledge/README.md) | Reviewed information intended for reuse or publication |
+| [Taxonomy](../knowledge/taxonomy.md) | Provisional categories to evolve from user questions |
+| [Content model](../knowledge/content-model.md) | Candidate fields for a future curated entry |
+| [Quality guidelines](../knowledge/quality-guidelines.md) | Standards for clear, traceable, current information |
+
+## Operations and decisions
+
+- [Operations index](../operations/README.md): repeatable research and publishing work.
+- [Decision records](decisions/README.md): significant choices and their status.
+- [Decision template](decisions/000-template.md): starting point for a new record.
+- [Contributing](../CONTRIBUTING.md): how to help shape the project.
+- [Work log](work-log.md): dated handoff notes, commands, outcomes, and repository state.
+
+## Historical material
+
+The [archive](../archive/README.md) preserves earlier concepts and documents. Historical files are kept for context and are not automatically current policy.
+
+## Reading status
+
+- **Current working direction:** the best current description, still open to refinement.
+- **Proposed:** an option for discussion.
+- **Hypothesis:** needs evidence.
+- **Accepted decision:** explicitly accepted and recorded in a decision record.
+- **Historical:** retained for context, not current policy.
+
+Do not interpret the presence of a document as proof that its ideas have been accepted.

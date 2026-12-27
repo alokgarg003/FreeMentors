@@ -4,7 +4,7 @@ Decision records keep important choices understandable to future contributors. U
 
 ## Current status
 
-There are no accepted project decisions yet. The foundation and pillars in [the project foundation](../foundation.md) are proposals for discussion.
+There are no accepted project-scope or business-model decisions yet. The [vision](../vision.md), [strategy](../strategy.md), and Phase 01 research plan are working directions; they do not establish a live service or finalized audience.
 
 ## Recording a decision
 
