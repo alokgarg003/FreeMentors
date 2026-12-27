@@ -40,6 +40,6 @@ Separate what a source says from your interpretation. Prefer primary sources, us
 - Do not add private, sensitive, or confidential participant or business information.
 - Use a decision record for lasting choices about scope, identity, privacy, governance, business direction, or architecture.
 - Update indexes and inbound links when moving or renaming files; preserve the full content of historical material.
-- Open a pull request against `main`, describe the files changed and checks performed, and wait for review before merging.
+- Open a pull request against `main`, describe the files changed and checks performed, and wait for review before merging. Follow the [pull request workflow](operations/pull-request-workflow.md).
 
 There is no application to install or automated test suite to run. If software and checks are added, document the actual development and verification commands here.

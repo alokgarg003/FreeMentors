@@ -6,12 +6,12 @@ It is a factual project record, not a transcript of private reasoning. Do not pu
 
 ## Current snapshot — 2026-12-27
 
-- **Latest base:** `origin/main` is at `78c2d3b`, including the merged foundation, build-readiness, broader concept, and source URL changes. Local `main` is still behind; the current refactor branch was created from the remote-tracking branch.
-- **Current checkout:** `docs/phase-01-workspace-refactor`, based on `origin/main` at `78c2d3b`.
-- **Refactor state:** local only, not committed or pushed. The task changes are staged for review; this final handoff-log refresh is the only unstaged file. The restored `docs/README.md` index conflict has been resolved in the staged review set.
-- **Backup:** `stash@{0}` named `WIP before phase-01 workspace refactor` remains as a backup. The key WIP foundation, questions, and website brief were also copied under `archive/working-drafts/`.
-- **Source collection:** `source directory urls/Source_Urls_1.md` remains intact on this branch. Its entries have not been individually verified.
-- **Production state:** no PR was opened and nothing from this refactor was pushed or deployed. Follow `AGENTS.md` approval and review steps.
+- **Latest base:** `origin/main` is at `7797ea2`, the merged Phase 01 workspace refactor.
+- **Current checkout:** `docs/pull-request-flow`, based on the refreshed `origin/main`.
+- **Current task:** local pull-request workflow, template, and proposed branch-rule guidance; not committed or pushed. No PR is open.
+- **GitHub settings visibility:** the rulesets query returned no rulesets; the branch-protection endpoint returned HTTP 403 for this session, so protection status could not be confirmed.
+- **Source collection:** `source directory urls/Source_Urls_1.md` remains in the repository. Its entries have not been individually verified.
+- **Production state:** no product deployment is claimed. Follow `AGENTS.md` approval and review steps before publishing repository changes.
 
 ## Project direction under discussion
 
@@ -21,6 +21,15 @@ It is a factual project record, not a transcript of private reasoning. Do not pu
 - Still undecided: first audience and problem, service role, business categories, fees, the meaning of “Free,” name fit, data and trust processes, and any pilot.
 
 ## Useful history and command notes
+
+### 2026-12-27 — Pull request workflow and rules
+
+- **Request summary:** prepare a pull request flow, setup and rules, and identify possible enhancements.
+- **Approach:** add review guidance and a PR template in the repository; describe GitHub branch rules as a proposal rather than changing settings whose protection state and reviewer coverage could not be verified.
+- **Files changed:** `.github/PULL_REQUEST_TEMPLATE.md`, `operations/pull-request-workflow.md`, `operations/README.md`, `CONTRIBUTING.md`, `docs/README.md`, and this work log.
+- **Commands and outcomes:** `git fetch origin` refreshed `origin/main` to `7797ea2`; `git switch -c docs/pull-request-flow origin/main` created the task branch. `gh api repos/alokgarg003/FreeMentors/rulesets` returned no rulesets; querying `branches/main/protection` returned HTTP 403 (not accessible to this integration).
+- **Verification:** `git diff --check` passed; manually reviewed the new workflow, template, and their repository-relative links. No CI or automated test suite currently exists, so no automated tests were run.
+- **State:** local task branch only; no commit, push, PR, or repository-settings change. User review is the next step.
 
 ### 2026-12-27 — Phase 01 workspace and information refactor
 
