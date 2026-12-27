@@ -1,29 +1,45 @@
 # Contributing to FreeMentors
 
-Thanks for helping shape FreeMentors. The repository is at an early foundation stage, so thoughtful questions and documentation are useful contributions alongside code.
+Thank you for helping shape FreeMentors. At this stage, business experience, research, useful sources, careful feedback, and documentation are as valuable as code.
 
 ## Get oriented
 
-1. Read the [documentation index](docs/README.md).
-2. Review the [project foundation](docs/foundation.md) and [open questions](docs/questions.md).
-3. Read the [build-readiness guide](docs/build-readiness.md) before proposing application code.
-4. Check existing [decision records](docs/decisions/README.md) before proposing a change that may conflict with an agreed direction.
+1. Read the [vision](docs/vision.md) and [current status](docs/project-status.md).
+2. Review the [documentation index](docs/README.md) and [strategy](docs/strategy.md).
+3. Read the [research method](docs/research-method.md) before adding research notes.
+4. Check [decision records](docs/decisions/README.md) before proposing a direction that may already have been discussed.
 
 ## Ways to contribute
 
-- Share evidence or experience that helps answer an open question.
-- Improve a draft while marking assumptions and proposals clearly.
-- Propose a small pilot or a way to learn from prospective learners and mentors.
-- Add an accepted decision record when a lasting choice is made.
-- Improve code, accessibility, privacy, safety, operations, or contributor onboarding as the project develops.
+- Describe a real business or personal discovery problem and how you handle it today.
+- Share a source, tool, company, initiative, resource, or opportunity worth studying.
+- Explain a business workflow, people need, cost, or decision in enough context to understand it.
+- Compare existing solutions fairly and include their limitations.
+- Suggest organizations already working in a related area.
+- Help improve research, writing, accessibility, design, or code.
+- Propose a small experiment that can answer a real question.
+
+The first research pass focuses on small-business needs, while keeping other audiences in view. Participation does not imply a chosen product direction or guarantee of a listing, job, mentor, customer, partnership, or outcome.
+
+## Submitting research
+
+For each source, record where possible:
+
+- Name and canonical URL
+- What it is and who it serves
+- Why it may be relevant
+- Date checked
+- Important limits, eligibility, costs, or uncertainty
+
+Separate what a source says from your interpretation. Prefer primary sources, use your own summaries, and link to the original instead of copying large sections.
 
 ## Proposing changes
 
-- Keep a change focused and explain why it helps.
-- Distinguish observed facts, personal experience, hypotheses, and proposals.
-- Do not add personal or sensitive information from participants to repository files.
-- For important product, safety, privacy, governance, or architecture choices, use a decision record and invite feedback from affected people.
-- Open a pull request against `main` with a short summary, relevant context, and checks performed. Link related questions or decisions.
-- Wait for review before merging. Address requested changes in the same pull request when practical.
+- Keep changes focused and explain the reason.
+- Label facts, observations, hypotheses, proposals, and decisions distinctly.
+- Do not add private, sensitive, or confidential participant or business information.
+- Use a decision record for lasting choices about scope, identity, privacy, governance, business direction, or architecture.
+- Update indexes and inbound links when moving or renaming files; preserve the full content of historical material.
+- Open a pull request against `main`, describe the files changed and checks performed, and wait for review before merging.
 
-There is no application to install or test yet. As software and automated checks are added, this guide should be updated with setup and verification steps.
+There is no application to install or automated test suite to run. If software and checks are added, document the actual development and verification commands here.
