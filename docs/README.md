@@ -35,7 +35,7 @@ This index separates the project's direction, research, reviewed knowledge, oper
 
 ## Operations and decisions
 
-- [Operations index](../operations/README.md): repeatable research and publishing work.
+- [Operations index](../operations/README.md): repeatable research, pull request, and publishing work.
 - [Decision records](decisions/README.md): significant choices and their status.
 - [Decision template](decisions/000-template.md): starting point for a new record.
 - [Contributing](../CONTRIBUTING.md): how to help shape the project.
